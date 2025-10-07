@@ -1,0 +1,29 @@
+[
+    {
+        "id": "mhs_68e556ce8aa996.85661603",
+        "nama": "Bayu",
+        "nim": "23106050002",
+        "tanggal_lahir": "2005-05-15",
+        "alamat": "Konoha",
+        "created_at": "2025-10-07 18:07:10",
+        "updated_at": "2025-10-07 18:07:10"
+    },
+    {
+        "id": "mhs_68e556e7065696.20583441",
+        "nama": "Pasep",
+        "nim": "23106050011",
+        "tanggal_lahir": "2004-03-23",
+        "alamat": "Sampit",
+        "created_at": "2025-10-07 18:07:35",
+        "updated_at": "2025-10-07 18:08:19"
+    },
+    {
+        "id": "mhs_68e556fdb149c3.21557508",
+        "nama": "Kernesss",
+        "nim": "23106050029",
+        "tanggal_lahir": "2025-03-08",
+        "alamat": "Pluto",
+        "created_at": "2025-10-07 18:07:57",
+        "updated_at": "2025-10-07 18:08:40"
+    }
+]
