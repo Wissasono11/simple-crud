@@ -1,24 +1,61 @@
 # Simple CRUD - Sistem Manajemen Data Mahasiswa
 
+![PHP Version](https://img.shields.io/badge/PHP-8.0+-blue.svg)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![Status](https://img.shields.io/badge/Status-Active-success.svg)
+
 Aplikasi web sederhana untuk mengelola data mahasiswa menggunakan PHP native dengan penyimpanan data JSON. Aplikasi ini memiliki fitur CRUD (Create, Read, Update, Delete) lengkap dengan antarmuka yang responsif dan modern.
 
-## Fitur Utama
+## 🚀 Quick Start
 
-- ✅ **CRUD Operations**: Tambah, lihat, edit, dan hapus data mahasiswa
-- 🔍 **Live Search**: Pencarian real-time berdasarkan nama, NIM, atau alamat
-- 📱 **Responsive Design**: Tampilan yang optimal di desktop dan mobile
-- 🔔 **Toast Notifications**: Notifikasi modern untuk feedback operasi
-- 📊 **Clean UI**: Antarmuka yang bersih dengan Tailwind CSS
-- 📁 **Modular Structure**: Kode terorganisir dalam struktur MVC-like
-- 🎨 **Modern Sidebar**: Navigasi sidebar yang dapat di-toggle
+```bash
+# Clone repository
+git clone https://github.com/Wissasono11/simple-crud.git
+cd simple-crud
 
-## Teknologi yang Digunakan
+# Jalankan server PHP
+php -S localhost:8000
 
-- **Backend**: PHP 8.0+
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+)
-- **CSS Framework**: Tailwind CSS
-- **Data Storage**: JSON File
-- **Server**: PHP Built-in Development Server
+# Buka browser
+# http://localhost:8000
+```
+
+## ✨ Fitur Utama
+
+| Fitur | Deskripsi |
+|-------|-----------|
+| 📝 **CRUD Operations** | Tambah, lihat, edit, dan hapus data mahasiswa |
+| 🔍 **Live Search** | Pencarian real-time berdasarkan nama, NIM, atau alamat |
+| 📱 **Responsive Design** | Tampilan optimal di desktop dan mobile |
+| 🔔 **Toast Notifications** | Notifikasi modern untuk feedback operasi |
+| 🎨 **Modern UI** | Antarmuka bersih dengan Tailwind CSS |
+| 📁 **Modular Structure** | Kode terorganisir dalam struktur MVC-like |
+| � **Smart Sidebar** | Navigasi sidebar yang dapat di-toggle |
+| 📊 **Data Validation** | Validasi input dengan sanitasi keamanan |
+| 📋 **Audit Logging** | Sistem log untuk tracking perubahan data |
+| ⌨️ **Keyboard Shortcuts** | Shortcut untuk navigasi cepat |
+
+## 🛠️ Tech Stack
+
+| Layer | Technology | Version |
+|-------|-----------|---------|
+| **Backend** | PHP | 8.0+ |
+| **Frontend** | HTML5, CSS3, JavaScript | ES6+ |
+| **CSS Framework** | Tailwind CSS | 3.x |
+| **Data Storage** | JSON File | - |
+| **Server** | PHP Built-in Server | - |
+| **Version Control** | Git | - |
+
+## 📸 Screenshots
+
+### Dashboard Utama
+![Dashboard](https://via.placeholder.com/800x400/f3f4f6/374151?text=Dashboard+Mahasiswa)
+
+### Form Tambah Data
+![Form](https://via.placeholder.com/800x300/f3f4f6/374151?text=Form+Tambah+Data)
+
+### Toast Notification
+![Toast](https://via.placeholder.com/400x100/10b981/ffffff?text=Toast+Notification)
 
 ## Struktur Proyek
 
@@ -55,65 +92,43 @@ simple-crud/
 - **Web Browser**: Chrome, Firefox, Safari, atau Edge (versi terbaru)
 - **Operating System**: Windows, macOS, atau Linux
 
-## Cara Menjalankan Proyek di Lokal
+## 🚀 Instalasi & Setup
 
-### Metode 1: Menggunakan PHP Built-in Server (Recommended)
+### Metode 1: PHP Built-in Server (⭐ Recommended)
 
-1. **Clone atau Download Proyek**
-   ```bash
-   # Jika menggunakan git
-   git clone <repository-url>
-   cd simple-crud
-   
-   # Atau download dan ekstrak ke folder lokal
-   ```
+```bash
+# 1️⃣ Clone repository
+git clone https://github.com/Wissasono11/simple-crud.git
+cd simple-crud
 
-2. **Pastikan PHP Terinstall**
-   ```bash
-   php --version
-   ```
-   Jika belum terinstall, download PHP dari [php.net](https://php.net/downloads.php)
+# 2️⃣ Cek PHP version (minimal 8.0)
+php --version
 
-3. **Navigasi ke Folder Proyek**
-   ```bash
-   cd path/to/simple-crud
-   ```
+# 3️⃣ Jalankan server
+php -S localhost:8000
 
-4. **Jalankan PHP Server**
-   ```bash
-   php -S localhost:8000
-   ```
+# 4️⃣ Buka browser
+# http://localhost:8000
+```
 
-5. **Akses Aplikasi**
-   Buka browser dan kunjungi: `http://localhost:8000`
+> 💡 **Tips**: Pastikan port 8000 tidak digunakan aplikasi lain
 
-### Metode 2: Menggunakan XAMPP/WAMP/MAMP
+### Metode 2: XAMPP/WAMP/MAMP
 
-1. **Install XAMPP/WAMP/MAMP**
-   - Download dari website resmi sesuai OS Anda
-   - Install dan jalankan Apache
+| Platform | Path | URL |
+|----------|------|-----|
+| **XAMPP** | `C:/xampp/htdocs/simple-crud/` | `http://localhost/simple-crud/` |
+| **WAMP** | `C:/wamp64/www/simple-crud/` | `http://localhost/simple-crud/` |
+| **MAMP** | `/Applications/MAMP/htdocs/simple-crud/` | `http://localhost/simple-crud/` |
 
-2. **Copy Proyek ke Directory Web**
-   - **XAMPP**: Copy ke `C:/xampp/htdocs/simple-crud/`
-   - **WAMP**: Copy ke `C:/wamp64/www/simple-crud/`
-   - **MAMP**: Copy ke `/Applications/MAMP/htdocs/simple-crud/`
+### Metode 3: Laragon (Windows Only)
 
-3. **Akses Aplikasi**
-   Buka browser dan kunjungi: `http://localhost/simple-crud/`
-
-### Metode 3: Menggunakan Laragon (Windows)
-
-1. **Install Laragon**
-   Download dari [laragon.org](https://laragon.org/download/)
-
-2. **Copy Proyek**
-   Copy folder proyek ke `C:/laragon/www/simple-crud/`
-
-3. **Start Laragon**
-   Klik "Start All" di Laragon
-
-4. **Akses Aplikasi**
-   Buka browser dan kunjungi: `http://simple-crud.test/` atau `http://localhost/simple-crud/`
+```bash
+# 1. Download Laragon dari laragon.org
+# 2. Copy ke C:/laragon/www/simple-crud/
+# 3. Start Laragon → "Start All"
+# 4. Akses: http://simple-crud.test/
+```
 
 ## Konfigurasi Awal
 
@@ -134,104 +149,144 @@ Pastikan file `data/mahasiswa.json` dapat dibaca dan ditulis. Jika file kosong a
 2. Jika muncul halaman utama dengan sidebar, aplikasi berhasil berjalan
 3. Coba tambah data mahasiswa untuk memastikan fungsi CRUD bekerja
 
-## Penggunaan Aplikasi
+## 📖 Panduan Penggunaan
 
-### Menambah Data Mahasiswa
-1. Klik tombol "**+ Tambah Data**" di halaman utama
-2. Isi form dengan data mahasiswa:
-   - **Nama**: Nama lengkap mahasiswa
-   - **NIM**: Nomor Induk Mahasiswa (harus unik)
-   - **Tanggal Lahir**: Format YYYY-MM-DD
-   - **Alamat**: Alamat lengkap mahasiswa
-3. Klik "**Simpan**"
+### 📝 Operasi CRUD
 
-### Mencari Data
-- Gunakan kolom pencarian di header untuk mencari berdasarkan nama, NIM, atau alamat
-- Pencarian bekerja secara real-time tanpa perlu menekan tombol
+| Aksi | Langkah | Shortcut |
+|------|---------|----------|
+| **Create** | Klik "**+ Tambah Data**" → Isi form → Simpan | - |
+| **Read** | Data otomatis tampil di tabel utama | - |
+| **Update** | Klik ✏️ Edit → Ubah data → Update | - |
+| **Delete** | Klik 🗑️ Hapus → Konfirmasi | - |
+| **Search** | Ketik di kolom pencarian (real-time) | `Ctrl+K` |
 
-### Mengedit Data
-1. Klik tombol **Edit** (ikon pensil) pada baris data yang ingin diubah
-2. Ubah data sesuai kebutuhan
-3. Klik "**Update**"
+### ⌨️ Keyboard Shortcuts
 
-### Menghapus Data
-1. Klik tombol **Hapus** (ikon tempat sampah) pada baris data
-2. Konfirmasi penghapusan pada dialog yang muncul
-3. Data akan dihapus dan muncul notifikasi
+| Shortcut | Fungsi |
+|----------|--------|
+| `Ctrl/Cmd + K` | Fokus ke kolom pencarian |
+| `Escape` | Bersihkan pencarian |
+| `Enter` | Submit form |
 
-### Keyboard Shortcuts
-- **Ctrl/Cmd + K**: Fokus ke kolom pencarian
-- **Escape**: Bersihkan pencarian (saat fokus di kolom pencarian)
+### 📋 Format Data
 
-## Troubleshooting
+| Field | Format | Contoh |
+|-------|--------|---------|
+| **Nama** | Text (max 100 char) | `John Doe` |
+| **NIM** | Alphanumeric (unique) | `21050001` |
+| **Tanggal Lahir** | YYYY-MM-DD | `2000-05-15` |
+| **Alamat** | Text (max 255 char) | `Jl. Sudirman No. 1` |
 
-### Problem: "Permission Denied" saat menyimpan data
-**Solusi**:
+## 🔧 Troubleshooting
+
+<details>
+<summary><b>🚫 Permission Denied</b></summary>
+
 ```bash
 # Linux/macOS
 chmod 755 data/ logs/
 chmod 644 data/mahasiswa.json logs/*.log
 
-# Windows: Klik kanan folder → Properties → Security → Edit → Full Control
+# Windows: Properties → Security → Full Control
 ```
+</details>
 
-### Problem: "Port 8000 already in use"
-**Solusi**:
+<details>
+<summary><b>🔌 Port Already in Use</b></summary>
+
 ```bash
-# Gunakan port lain
+# Ganti port
 php -S localhost:8080
 
-# Atau kill process yang menggunakan port 8000
-# Windows
+# Kill process (Windows)
 netstat -ano | findstr :8000
-taskkill /PID <PID_NUMBER> /F
+taskkill /PID <PID> /F
 
-# Linux/macOS
+# Kill process (Linux/macOS)
 lsof -ti:8000 | xargs kill
 ```
+</details>
 
-### Problem: Halaman tidak load dengan benar
-**Solusi**:
-1. Pastikan PHP versi 8.0+
-2. Cek error log: `php -S localhost:8000 -t . 2>&1`
-3. Pastikan semua file ada dan tidak corrupt
-4. Clear browser cache
+<details>
+<summary><b>📄 Page Not Loading</b></summary>
 
-### Problem: Data tidak tersimpan
-**Solusi**:
-1. Cek permission folder `data/` dan file `mahasiswa.json`
-2. Pastikan disk space cukup
-3. Cek error log PHP untuk pesan error detail
+1. ✅ Cek PHP version: `php --version`
+2. 🔍 Cek error log: `php -S localhost:8000 -t . 2>&1`
+3. 🧹 Clear browser cache
+4. 📁 Pastikan semua file lengkap
+</details>
 
-## Kontribusi
+<details>
+<summary><b>💾 Data Not Saving</b></summary>
 
-Jika ingin berkontribusi pada proyek ini:
+1. 📁 Cek permissions folder `data/`
+2. 💽 Pastikan disk space cukup
+3. 📝 Cek error log PHP
+4. 🔒 Pastikan file tidak read-only
+</details>
 
-1. Fork repository
-2. Buat branch untuk fitur baru (`git checkout -b fitur-baru`)
-3. Commit perubahan (`git commit -am 'Tambah fitur baru'`)
-4. Push ke branch (`git push origin fitur-baru`)
-5. Buat Pull Request
+## 🤝 Contributing
 
-## Lisensi
+Kontribusi sangat diterima! Ikuti langkah berikut:
 
-Proyek ini menggunakan lisensi MIT. Silakan gunakan dan modifikasi sesuai kebutuhan.
+```bash
+# 1. Fork repository
+# 2. Clone fork Anda
+git clone https://github.com/YOUR_USERNAME/simple-crud.git
 
-## Changelog
+# 3. Buat branch fitur
+git checkout -b feature/fitur-baru
 
-### v1.0.0 (Current)
-- ✅ Implementasi CRUD operations lengkap
-- ✅ Toast notification system
+# 4. Commit perubahan
+git commit -m "feat: tambah fitur baru"
+
+# 5. Push ke branch
+git push origin feature/fitur-baru
+
+# 6. Buat Pull Request
+```
+
+### 📋 Contribution Guidelines
+- Gunakan [Conventional Commits](https://conventionalcommits.org/)
+- Tambahkan tests untuk fitur baru
+- Update dokumentasi jika diperlukan
+- Pastikan code style konsisten
+
+## 📄 License
+
+Proyek ini menggunakan [MIT License](LICENSE). Silakan gunakan dan modifikasi sesuai kebutuhan.
+
+## 📈 Changelog
+
+### v1.0.0 (2025-10-08)
+- ✅ CRUD operations lengkap
+- ✅ Toast notification system  
 - ✅ Responsive design dengan Tailwind CSS
 - ✅ Live search functionality
 - ✅ Modular controller structure
 - ✅ Logging system untuk audit trail
 - ✅ Modern sidebar navigation
+- ✅ Indonesian comments & documentation
 
-## Kontak
+## 📊 Stats
 
-Jika ada pertanyaan atau saran, silakan buat issue di repository atau hubungi developer.
+![GitHub stars](https://img.shields.io/github/stars/Wissasono11/simple-crud?style=social)
+![GitHub forks](https://img.shields.io/github/forks/Wissasono11/simple-crud?style=social)
+![GitHub issues](https://img.shields.io/github/issues/Wissasono11/simple-crud)
+
+## 📞 Support
+
+- 🐛 **Bug Reports**: [Create Issue](https://github.com/Wissasono11/simple-crud/issues)
+- 💡 **Feature Requests**: [Create Issue](https://github.com/Wissasono11/simple-crud/issues)
+- 📧 **Email**: [Contact Developer](mailto:developer@example.com)
 
 ---
 
-**Happy Coding! 🚀**
+<div align="center">
+
+**Dibuat dengan ❤️ menggunakan PHP & Tailwind CSS**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Wissasono11-black?logo=github)](https://github.com/Wissasono11)
+
+</div>
